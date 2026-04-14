@@ -1,0 +1,19 @@
+{
+    "products": [
+        {
+            "title": "Samsung Galaxy A8",
+            "price": 49099,
+            "category": "phone"
+        },
+        {
+            "title": "Acer Aspire 3",
+            "price": 69099,
+            "category": "notebook"
+        },
+        {
+            "title": "Xiaomi 50' IPS 4k",
+            "price": 39099,
+            "category": "tv"
+        }
+    ]
+}

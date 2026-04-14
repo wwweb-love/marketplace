@@ -1,0 +1,6 @@
+export * from "./Main/Main"
+export * from "./Product/Product"
+export * from "./Basket/Basket"
+export * from "./Authentication/Authentication"
+export * from "./Registration/Registration"
+export * from "./NotFound/NotFound"
