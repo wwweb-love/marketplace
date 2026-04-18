@@ -1,23 +1,21 @@
 import styled from "styled-components"
 import { Button } from "../Button/Button"
+import { Logo, Search, Panel } from "./components"
 
 const HeaderContainer = ({ className }) => {
     return (
 
         <div className={className}>
-            <h1>Шапка</h1>
-
-            <div className="header-btn">
-                <Button>Войти</Button> / <Button>Регистрация</Button>
-            </div>
+            <Logo />
+            <Search />
+            <Panel />
         </div>
     )
 }
 
 
 export const Header = styled(HeaderContainer)`
-    width: 100%;
-    height: 60px;
+    width: 1416px;
     display: flex;
     justify-content: space-between;
     align-items: center;

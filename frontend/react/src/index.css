@@ -30,6 +30,23 @@
   font-style: italic;
 }
 
+/* Подключение Onest  */
+@font-face {
+  font-family: 'Onest';
+  src: url('/fonts/Onest/Onest-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-stretch: 75% 125%;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Onest';
+  src: url('/fonts/Onest/Onest-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-stretch: 75% 125%;
+  font-style: italic;
+}
+
 
 * {
   margin: 0;
@@ -38,7 +55,5 @@
 }
 
 body {
-  background-color: #242424;
-  color: #fafafa;
-  font-family: 'Montserrat', 'Roboto', sans-serif;
+  font-family: 'Onest', sans-serif;
 }
