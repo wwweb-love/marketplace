@@ -1,5 +1,5 @@
 import styled from "styled-components"
-import { AuxiliaryPanel, ProductMain } from "./components"
+import { AuxiliaryPanel, ProductMain, ProductsFromTheCategory, ProductDescription, ProductInfo, ProductReviews } from "./components"
 
 const ProductContainer = ({className}) => {
     return (
@@ -7,6 +7,14 @@ const ProductContainer = ({className}) => {
             <AuxiliaryPanel />
 
             <ProductMain />
+
+            <ProductsFromTheCategory />
+
+            <ProductDescription />
+
+            <ProductInfo />
+
+            <ProductReviews />
         </div>
     )
 }
@@ -16,5 +24,5 @@ export const Product = styled(ProductContainer)`
 
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 50px;
 `

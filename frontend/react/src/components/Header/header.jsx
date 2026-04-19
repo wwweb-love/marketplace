@@ -20,7 +20,7 @@ export const Header = styled(HeaderContainer)`
     justify-content: space-between;
     align-items: center;
     padding: 10px 40px;
-
+    border-radius: 0 0 30px 30px;
     .header-btn {
         font-size: 22px;
         font-weight: 900

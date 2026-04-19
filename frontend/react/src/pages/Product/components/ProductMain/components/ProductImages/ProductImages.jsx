@@ -2,6 +2,7 @@ import styled from "styled-components"
 import QuestionImg from "../../../../../../assets/img/main/question.png"
 import ArrowTop from "../../../../../../assets/img/product/arrow-top.svg?react"
 import ArrowBottom from "../../../../../../assets/img/product/arrow-bottom.svg?react"
+
 const ProductImagesContainer = ({ className }) => {
     return (
         <div className={className}>

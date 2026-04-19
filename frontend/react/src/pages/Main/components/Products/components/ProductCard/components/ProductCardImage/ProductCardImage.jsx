@@ -1,6 +1,7 @@
 import styled from "styled-components"
 import SaleSVG from "../../../../../../../../assets/img/main/sale.svg?react"
 import { LikeCard, SaleCard } from "./components"
+
 const ProductCardImageContainer = ({ className }) => {
 
     return (

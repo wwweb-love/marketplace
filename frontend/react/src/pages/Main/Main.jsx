@@ -5,13 +5,22 @@ const MainContainer = ({ className }) => {
 
     return (
         <div className={className}>
-            <Slider />
-            <Products />
+            <div className="wrapper-main">
+                <Slider />
+                <Products />
+            </div>
         </div>
     )
 }
 
 export const Main = styled(MainContainer)`
-    width: 1416px;
+    width: 100%;
     background-color: #f6f7fb;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0px;
+
+    .wrapper-main {
+        width: 1416px;
+    }
 `

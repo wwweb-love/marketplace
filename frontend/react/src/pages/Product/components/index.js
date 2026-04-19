@@ -1,2 +1,6 @@
 export * from "./AuxiliaryPanel/AuxiliaryPanel"
 export * from "./ProductMain/ProductMain"
+export * from "./ProductsFromTheCategory/ProductsFromTheCategory"
+export * from "./ProductDescription/ProductDescription"
+export * from "./ProductInfo/ProductInfo"
+export * from "./ProductReviews/ProductReviews"
