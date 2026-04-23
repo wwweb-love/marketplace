@@ -15,23 +15,23 @@ const ProductMarketContainer = ({ className }) => {
                         <img className="logo-market-img" src={QuestionIMG} alt="Логотип маркета" />
                     </div>
                     <div className="title-market">Xingxiang Торговая компания</div>
-                    <div className="reviews-market">
+                    {/* <div className="reviews-market">
                         <StarSVG />
                         4.7
-                    </div>
+                    </div> */}
                 </div>
 
-                <div className="orders">
+                {/* <div className="orders">
                     <div className="orders-title">
                         <OrdersSVG />Заказы
                     </div>
                     <div className="orders-value">14.3 K</div>
-                </div>
+                </div> */}
 
-                <div className="info">
+                {/* <div className="info">
                     <InfoSVG />
                     О магазине
-                </div>
+                </div> */}
 
             </div>
         </div>
@@ -53,7 +53,7 @@ export const ProductMarket = styled(ProductMarketContainer)`
 
     .product-market-block {
         padding: 10px;
-        border: 1px solid #bbbbbb; 
+        // border: 1px solid #bbbbbb; 
         border-radius: 15px;
         display: flex;
         flex-direction: column;
@@ -64,7 +64,8 @@ export const ProductMarket = styled(ProductMarketContainer)`
         width: 100%;
         height: 50px;
         display: flex;
-        justify-content: space-between;
+        gap: 15px;
+        // justify-content: space-between;
         align-items: center;
     }
 

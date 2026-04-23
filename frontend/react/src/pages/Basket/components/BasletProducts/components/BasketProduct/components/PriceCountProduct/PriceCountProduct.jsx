@@ -1,13 +1,14 @@
 import styled from "styled-components"
 import PlusSVG from "../../../../../../../../assets/img/basket/plus.svg?react"
 import MinusSVG from "../../../../../../../../assets/img/basket/minus.svg?react"
+import BasketDeleteSVG from "../../../../../../../../assets/img/basket/basket-delete.svg?react"
 
 const PriceCountProductContainer = ({ className }) => {
     return (
         <div className={className}>
             <div className="price">
                 <div className="price-now">884 Р</div>
-                <div className="price-old">907 Р</div>
+                {/* <div className="price-old">907 Р</div> */}
             </div>
             <div className="count">
                 <div className="action-btn">
@@ -17,6 +18,11 @@ const PriceCountProductContainer = ({ className }) => {
                 </div>
                 <div className="note-count">Количество<br />ограничено</div>
             </div>
+
+            <div className="basket-delete block-svg">
+                <BasketDeleteSVG className="basket-delete-svg svg" />
+            </div>
+
         </div>
     )
 }
@@ -70,5 +76,21 @@ export const PriceCountProduct = styled(PriceCountProductContainer)`
 
     .note-count {
         color: red;
+    }
+
+    .block-svg {
+        width: 30px;
+        height: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #d9e6ff;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    .svg {
+        width: 17px;
+        height: 17px;
     }
 `

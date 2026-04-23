@@ -12,7 +12,7 @@ const PanelContainer = ({ className }) => {
         <div className={className}>
                 <ButtonPanel icon={<LoginSVG />}>Войти</ButtonPanel>
                 <ButtonPanel color="#8b8b8b" icon={<DeliverySVG />}>Заказы</ButtonPanel>
-                <ButtonPanel color="#8b8b8b" icon={<LikeSVG />}>Избранное</ButtonPanel>
+                {/* <ButtonPanel color="#8b8b8b" icon={<LikeSVG />}>Избранное</ButtonPanel> */}
                 <ButtonPanel color="#8b8b8b" icon={<BasketSVG />}>Корзина</ButtonPanel>
         </div>
     )

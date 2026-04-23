@@ -4,8 +4,8 @@ const PriceCardContainer = ({ className }) => {
     return (
         <div className={className}>
             <p className="price-main">132 ₽</p>
-            <p className="price-old">336 ₽</p>
-            <p className="price-discount">-60%</p>
+            {/* <p className="price-old">336 ₽</p> */}
+            {/* <p className="price-discount">-60%</p> */}
         </div>
     )
 }

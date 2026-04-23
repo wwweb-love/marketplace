@@ -10,16 +10,16 @@ const ProductPayContainer = ({ className }) => {
                     <span className="price">308 ₽</span> до 22 апреля
                 </div>
 
-                <div>
+                {/* <div>
                     <span className="price-old">340 ₽</span> после
-                </div>
+                </div> */}
             </div>
 
             <div className="product-pay-btn">
                 <Button className="btn-basket"><span>В корзину</span><br />Доставим с 3 мая</Button>
-                <div className="btn-like">
+                {/* <div className="btn-like">
                     <LikeBlueSVG />
-                </div>
+                </div> */}
             </div>
 
             <div className="btn-pay-now">Купить сейчас</div>
@@ -78,7 +78,7 @@ export const ProductPay = styled(ProductPayContainer)`
         display: flex;
         flex-direction: column;
         align-items: center;
-        width: 83%;
+        width: 100%;
         gap: 0;
         font-size: 12px;
         line-height: 12px;

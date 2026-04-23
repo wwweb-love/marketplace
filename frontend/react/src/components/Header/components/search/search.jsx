@@ -4,7 +4,7 @@ import { ButtonCategory, InputSearch, ButtonSearch } from "./components"
 const SearchContainer = ({ className }) => {
     return (
         <div className={className}>
-            <ButtonCategory />
+            {/* <ButtonCategory /> */}
             <InputSearch />
             <ButtonSearch />
         </div>

@@ -4,9 +4,9 @@ import { ProductSale, ProductPay, ProductDelivery, ProductMarket } from "./compo
 const ProductActionsContainer = ({ className }) => {
     return (
         <div className={className}>
-            <ProductSale />
+            {/* <ProductSale /> */}
             <ProductPay />
-            <ProductDelivery />
+            {/* <ProductDelivery /> */}
             <ProductMarket />
         </div>
     )

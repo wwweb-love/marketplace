@@ -7,11 +7,11 @@ const ProductCardImageContainer = ({ className }) => {
     return (
         <div className={className}>
 
-            <LikeCard />
+            {/* <LikeCard /> */}
 
             <img className="product-card-img" src="https://ir.ozone.ru/s3/multimedia-p/wc300/6590093317.jpg" alt="Товар" />
         
-            <SaleCard />
+            {/* <SaleCard /> */}
         
         </div>
     )
@@ -19,14 +19,15 @@ const ProductCardImageContainer = ({ className }) => {
 
 export const ProductCardImage = styled(ProductCardImageContainer)`
     width: 265px;
-    height: 356px;
+    height: 265px;
     background-color: white;
 
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: space-around;
 
     cursor: pointer;
+    
 
     .product-card-img {
         width: 265px;

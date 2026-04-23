@@ -1,6 +1,6 @@
 import styled from "styled-components"
 import QuestionIMG from "../../../../../../../../assets/img/main/question.png"
-import BasketDeleteSVG from "../../../../../../../../assets/img/basket/basket-delete.svg?react"
+// import BasketDeleteSVG from "../../../../../../../../assets/img/basket/basket-delete.svg?react"
 import LikeSVG from "../../../../../../../../assets/img/main/like-black.svg?react"
 import { SaleCard } from "../../../../../../../Main/components/Products/components/ProductCard/components/ProductCardImage/components/SaleCard/SaleCard"
 
@@ -12,17 +12,18 @@ const AvatarTitleProductContainer = ({ className }) => {
             </div>
             <div className="info">
                 <div className="title-product">Ковер Розы 3D 60x90 см</div>
-                <SaleCard className="sale" />
+                {/* <SaleCard className="sale" /> */}
                 <div className="block-btn">
-                    <div className="like block-svg">
+                    {/* <div className="like block-svg">
                         <LikeSVG className="like-svg svg" />
-                    </div>
+                    </div> */}
 
-                    <div className="basket-delete block-svg">
+                    {/* <div className="basket-delete block-svg">
+                        
                         <BasketDeleteSVG className="basket-delete-svg svg" />
-                    </div>
+                    </div> */}
                     
-                    <div className="pay">Купить</div>
+                    {/* <div className="pay">Купить</div> */}
                 </div>
             </div>
         </div>
@@ -67,22 +68,6 @@ export const AvatarTitleProduct = styled(AvatarTitleProductContainer)`
         display: flex;
         align-items: center;
         gap: 10px;
-    }
-
-    .block-svg {
-        width: 30px;
-        height: 30px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        background-color: #d9e6ff;
-        border-radius: 10px;
-        cursor: pointer;
-    }
-
-    .svg {
-        width: 17px;
-        height: 17px;
     }
 
     .pay {

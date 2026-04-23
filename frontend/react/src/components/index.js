@@ -1,3 +1,5 @@
 export * from "./Header/header"
 export * from "./Button/Button"
 export * from "./Footer/Footer"
+export * from "./Authentication/Authentication"
+export * from "./Registration/Registration"

@@ -28,7 +28,7 @@ export const Products = styled(ProductsContainer)`
     padding: 5px 0px;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-
+    row-gap: 20px;
     justify-items: center;
     align-items: center;
 `

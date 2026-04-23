@@ -1,12 +1,13 @@
 import styled from "styled-components"
-import { Slider, Products } from "./components"
+import { Slider, Products, PanelSorted } from "./components"
 
 const MainContainer = ({ className }) => {
 
     return (
         <div className={className}>
             <div className="wrapper-main">
-                <Slider />
+                <PanelSorted />
+                {/* <Slider /> */}
                 <Products />
             </div>
         </div>

@@ -7,7 +7,7 @@ const LogoContainer = ({ className }) => {
     return (
         <div className={className}>
             <LogoPng className="logo-image" />
-            <Button icon={<CatalogIcon />}>Каталог</Button>
+            {/* <Button icon={<CatalogIcon />}>Каталог</Button> */}
         </div>
     )
 }
